@@ -3311,5 +3311,130 @@
       }
     ],
     "styles": ["Capoeira", "Ladainha", "Traditional"]
+  },
+  {
+    "id": "jn5SBrh8E0M",
+    "title": "Tamo Junto",
+    "slug": "tamo-junto",
+    "lyrics": [
+      {
+        "id": 1,
+        "original": "Tamo junto",
+        "en": "We're together",
+        "ko": "우리는 함께야",
+        "ja": "私たちは一緒だよ",
+        "fr": "Nous sommes ensemble",
+        "chorus": true
+      },
+      {
+        "id": 2,
+        "original": "Misturado",
+        "en": "United as one",
+        "ko": "하나로 어우러져",
+        "ja": "一つに混ざり合って",
+        "fr": "Tous réunis, mêlés les uns aux autres",
+        "chorus": true
+      },
+      {
+        "id": 3,
+        "original": "Quando berimbau tocar",
+        "en": "When the berimbau plays",
+        "ko": "베림바우가 울리면",
+        "ja": "ビリンバウが鳴ったら",
+        "fr": "Quand le berimbau jouera",
+        "chorus": true
+      },
+      {
+        "id": 4,
+        "original": "**Me diga quem é você",
+        "en": "Tell me who you are",
+        "ko": "네가 누구인지 말해줘",
+        "ja": "あなたが誰なのか教えて",
+        "fr": "Dis-moi qui tu es",
+        "chorus": true
+      },
+      {
+        "id": 5,
+        "original": "**Vamos vadiar",
+        "en": "Let's play capoeira",
+        "ko": "우리 함께 카포에라를 즐기자",
+        "ja": "一緒にカポエイラを楽しもう",
+        "fr": "Allons jouer à la capoeira",
+        "chorus": true
+      },
+      {
+        "id": 6,
+        "original": "Mano meu camarada",
+        "en": "My friend, my brother",
+        "ko": "내 친구, 나의 형제",
+        "ja": "友よ、私の兄弟",
+        "fr": "Mon ami, mon frère",
+        "chorus": false
+      },
+      {
+        "id": 7,
+        "original": "Irmão pra vida inteira",
+        "en": "A brother for life",
+        "ko": "평생 함께할 형제",
+        "ja": "一生の兄弟",
+        "fr": "Un frère pour la vie",
+        "chorus": false
+      },
+      {
+        "id": 8,
+        "original": "Com certeza é presente de Deus",
+        "en": "It is certainly a gift from God",
+        "ko": "분명 신이 주신 선물이야",
+        "ja": "間違いなく神様からの贈り物",
+        "fr": "C'est certainement un cadeau de Dieu",
+        "chorus": false
+      },
+      {
+        "id": 9,
+        "original": "Essa linda capoeira**",
+        "en": "This beautiful capoeira",
+        "ko": "이 아름다운 카포에라",
+        "ja": "この美しいカポエイラ",
+        "fr": "Cette magnifique capoeira",
+        "chorus": false
+      },
+      {
+        "id": 10,
+        "original": "Chega junto devagar",
+        "en": "Come closer slowly",
+        "ko": "천천히 다가와",
+        "ja": "ゆっくり近づいておいで",
+        "fr": "Approche-toi doucement",
+        "chorus": false
+      },
+      {
+        "id": 11,
+        "original": "Sabendo como chegar",
+        "en": "Knowing how to approach",
+        "ko": "어떻게 다가가야 하는지 알면서",
+        "ja": "どう近づけばいいかを知りながら",
+        "fr": "En sachant comment s'approcher",
+        "chorus": false
+      },
+      {
+        "id": 12,
+        "original": "Quem já deu a volta ao mundo",
+        "en": "Those who have traveled around the world",
+        "ko": "세상을 한 바퀴 돌아본 사람은",
+        "ja": "世界を一周したことのある人は",
+        "fr": "Celui qui a déjà fait le tour du monde",
+        "chorus": false
+      },
+      {
+        "id": 13,
+        "original": "Pisa no chão devagar",
+        "en": "Steps on the ground slowly",
+        "ko": "땅을 천천히 밟는다",
+        "ja": "ゆっくりと地面を踏む",
+        "fr": "Pose les pieds doucement sur le sol",
+        "chorus": false
+      }
+    ],
+    "styles": ["Capoeira", "Traditional"]
   }
 ]
